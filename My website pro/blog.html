@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sir Dennis & You Post</title>
+  <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header">
+    <div class="logo">Kode Science</div>
+    <div class="social-icons">
+      <a href="#"><img src="icons/instagram.svg" alt="Instagram"></a>
+      <a href="#"><img src="icons/facebook.svg" alt="Facebook"></a>
+      <a href="#"><img src="icons/pinterest.svg" alt="Pinterest"></a>
+      <a href="#"><img src="icons/newsletter.svg" alt="Newsletter"></a>
+    </div>
+  </header>
+
+  <!-- Intro Section -->
+  <section class="intro">
+    <h1>SIR DENNIS & YOU POST</h1>
+    <p>A curated space for Exploring Tech, ideas, and helpful resources. I share tips, insights, and finds to spark creativity, offer support, and make life and business a little easier and more beautiful.</p>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories">
+    <h2>Browse All <span>Categories</span></h2>
+    <div class="category-grid">
+      <div class="category">
+        <img src="pic1.jpg" alt="Business Tips">
+        <p>BUSINESS TIPS</p>
+      </div>
+      <div class="category">
+        <img src="pic2.jpg" alt="Designer Favorites">
+        <p>DESIGNER FAV'S</p>
+      </div>
+      <div class="category">
+        <img src="pic3.jpg" alt="Beginner Coding">
+        <p>Where should beginners start?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Article Dropdown Section -->
+  <section class="articles">
+    <div class="dropdown-header" onclick="toggleMenu()">
+      <span>All Articles</span>
+      <span class="arrow">&#9662;</span>
+    </div>
+    <div class="featured-article">
+      <img src="pic4.jpg" alt="Featured Article">
+      <div class="article-content">
+        <p class="category-label">programming Tips</p>
+        <h3>Key Features To Look For In A Web Design Partner</h3>
+      </div>
+    </div>
+    <div id="dropdown-menu" class="dropdown-menu hidden">
+      <ul>
+        <li>All Articles</li>
+        <li>Business Tips</li>
+        <li>Designer Favorites</li>
+        <li>Inspiration</li>
+        <li>Just For Fun</li>
+        <li>Site Launches</li>
+      </ul>
+      <button onclick="toggleMenu()" class="close-btn">X Close</button>
+    </div>
+  </section>
+
+  <!-- Subscription Popup -->
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <h2>Join Sir Dennis & You Post</h2>
+      <p>Thousands of readers are already here. Join them by subscribing today and get updates sent to your inbox!</p>
+      <form>
+        <label>Email *</label>
+        <input type="email" required>
+        <label>
+          <input type="checkbox" required>
+          Yes, subscribe me to Sir Dennis & You Post. *
+        </label>
+        <button type="submit">Submit</button>
+      </form>
+      <p class="privacy">* YOUR INFORMATION IS KEPT PRIVATE AND NEVER SHARED.</p>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-section">
+      <h4>Web Design</h4>
+      <ul>
+        <li>FAQ'S</li>
+        <li>READY MADE TEMPLATES</li>
+        <li>SEMI-CUSTOM</li>
+        <li>WEB MAINTENANCE</li>
+        <li>WHAT TO KNOW</li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h4>The Marketplace</h4>
+      <ul>
+        <li>CANVA TEMPLATES</li>
+        <li>FONT COLLECTIONS</li>
+        <li>SHOP PRINTABLES</li>
+        <li>FREEBIES</li>
+        <li>STYLED STOCK PHOTOS</li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h4>Explore More</h4>
+      <ul>
+        <li>ABOUT ME</li>
+        <li>CONTACT ME</li>
+        <li>TESTIMONIALS</li>
+        <li>THE BLOG</li>
+        <li>THE COMMUNITY</li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="blog.js"></script>
+</body>
+</html>

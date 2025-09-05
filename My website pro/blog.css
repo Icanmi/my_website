@@ -1,0 +1,191 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background-color: #173559;
+  color: #D6E6FF;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  font-family: 'Times New Roman', serif;
+  position: relative;
+}
+
+.social-icons img {
+  width: 24px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.intro {
+  text-align: center;
+  padding: 40px 20px;
+  
+}
+
+.intro h1 {
+  font-size: 2.5em;
+}
+
+.categories {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.categories h2 {
+  font-size: 24px;
+}
+
+.categories h2 span {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 28px;
+}
+
+.category-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.category img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.category p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.dropdown-header {
+  display: flex;
+  justify-content: space-between;
+  background: rgb(70, 20, 20);
+  padding: 10px;
+  cursor: pointer;
+}
+
+.featured-article {
+  display: flex;
+  padding: 20px;
+}
+
+.featured-article img {
+  width: 200px;
+  margin-right: 20px;
+}
+
+.article-content {
+  max-width: 600px;
+}
+
+.category-label {
+  color: gray;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.dropdown-menu {
+  background: #173559;
+  color: #D6E6FF;
+  padding: 20px;
+}
+
+.dropdown-menu.hidden {
+  display: none;
+}
+
+.dropdown-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dropdown-menu li {
+  margin-bottom: 10px;
+}
+
+.close-btn {
+  background: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup.hidden {
+  display: none;
+}
+
+.popup-content {
+  background: white;
+  padding: 30px;
+  max-width: 400px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+}
+
+.popup-content input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.popup-content button {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.privacy {
+  font-size: 12px;
+  color: #D6E6FF;
+  margin-top: 10px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  background: #173559;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.footer-section h4 {
+  font-style: italic;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section li {
+  margin: 8px 0;
+}

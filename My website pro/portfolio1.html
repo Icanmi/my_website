@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Calculator</title>
+  
+  <!-- Custom Styles -->
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    h2{
+      color: white ;
+    }
+    .how-it-works h2 {
+      font-size: 2rem;
+    }
+    .steps {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 20px;
+    }
+    .step {
+      background:#F0F8FF;
+      /* rgba(255, 255, 255, 1.0);*/
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      height:450px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+    .step:hover {
+      transform: scale(1.05);
+    }
+    .step h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+    
+   body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #fff;
+}
+
+.calculator {
+     height:400px;
+    background-color: #fff1e6;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#display {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+    text-align: right;
+    font-size: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 2px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+button {
+    height: 50px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    font-size: 1.5rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+
+  </style>
+</head>
+  <bo<div></div>dy style="background: #173559">
+
+  
+<!--html frame of the calculator -->
+<body style="background-color: #173559;>
+  <section class="how-it-works">
+    <div class="steps">
+<img src="cal.jpg" style= "border-radius:50px; height:100px; width: 100px">
+    <h2 style="font-size: 40px;"  id="contact">My Calculator</h2>
+      <div class="step">
+      <div class="calculator">
+      <input type="text" id="display">
+      <div class="buttons">
+      <button onclick="clearDisplay()">C</button>
+      <button onclick="appendToDisplay('7')">7</button>
+      <button onclick="appendToDisplay('8')">8</button>
+      <button onclick="appendToDisplay('9')">9</button>
+      <button onclick="appendToDisplay('/')">/</button>
+      <button onclick="appendToDisplay('4')">4</button>
+      <button onclick="appendToDisplay('5')">5</button>
+      <button onclick="appendToDisplay('6')">6</button>
+      <button onclick="appendToDisplay('*')">*</button>
+      <button onclick="appendToDisplay('1')">1</button>
+      <button onclick="appendToDisplay('2')">2</button>
+      <button onclick="appendToDisplay('3')">3</button>
+      <button onclick="appendToDisplay('-')">-</button>
+      <button onclick="appendToDisplay('0')">0</button>
+      <button onclick="appendToDisplay('%')">%</button>
+        <button onclick="calculateResult()">=</button>
+        <button onclick="appendToDisplay('+')">+</button>
+        <button onclick="appendToDisplay('.')">.</button>
+        <button onclick="appendToDisplay('00')">00</button>
+        <button onclick="calculateSquareRoot()">√</button>
+        
+      </div>
+      </div>
+       
+      </div>
+    </div>
+  </section>
+    <body style="background: #173559">
+    <button onclick="goBack()" class="back-button">← Back</button>
+    
+    <script>
+      function goBack() {
+        window.history.back();
+      }
+    </script>
+    
+    <style>
+      /* Styling the Back Button */
+      .back-button {
+        background-color: black;
+        /* WhatsApp Green */
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        font-size: 16px;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+      
+      .back-button:hover {
+        background-color: #1EBE5D;
+        /* Slightly darker green */
+      }
+    </style>
+  
+  <!-- Project -->
+  <script src="calculator.js">
+  
+   </script>
+  
+</body>
+</html>
